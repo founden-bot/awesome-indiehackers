@@ -150,6 +150,7 @@ An indie hacker is an independent creator who builds projects and makes money in
 
 - [Awesome Indie](https://github.com/mezod/awesome-indie)
 - [Awesome Startup](https://github.com/KrishMunot/awesome-startup)
+- [Startup Credits & 2027 Founder Stack Dataset](https://github.com/founden-bot/startup-credits-2027-dataset) - Verified open CSV/JSON dataset of 3,156+ startup credit programs, cloud/AI grants, and no-VC perks from [StartupPerks](https://startupperks.co).
 
 <details>
 <summary>🗄️ 1 archived list (removed from the list)</summary>
